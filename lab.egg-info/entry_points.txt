@@ -1,0 +1,19 @@
+[console_scripts]
+3beam_recorder = lab_apps.run_apps:generic_3beam_recorder
+4beam_recorder = lab_apps.run_apps:generic_4beam_recorder
+BaslerViewer = lab_apps.basler_viewer:main
+BaslerViewerGigE = lab_apps.basler_viewer_gige:main
+CEPslowloop = lab_apps.cep_slowloop.CEPslowloop:main
+EHD_viewer = lab_apps.run_apps:EHD_viewer
+OOViewerSeabreeze = lab_apps.OceanOpticsSeaBreeze:main
+RD_stage1_stretcher_cams = lab_apps.run_apps:RD_stage1_stretcher_cams
+RGBSpectrometerViewer = lab_apps.run_apps:RGBSpectrometerViewer
+TwoPointStabiliser = lab_apps.run_apps:TwoPointStabiliser
+ape_spider = spider.run_app_adc1000usb:run
+beam_recorder = lab_apps.run_apps:generic_beam_recorder
+osci_spectrometer = lab_apps.run_apps:OscillatorSpectrometer
+seafspider = seaf.app.run_app:run
+seafspider_mock = seaf.app.run_app_mock:run
+spider_mock = spider.run_app_mock:run
+webcam_viewer = lab_apps.run_apps:webcam_viewer
+

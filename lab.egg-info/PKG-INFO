@@ -1,0 +1,11 @@
+Metadata-Version: 1.1
+Name: lab
+Version: 0.1
+Summary: IC QOLS LC lab software
+Home-page: https://iclaserconsortium@bitbucket.org/danobias/lab
+Author: Dane Austin, Tobias Witting
+Author-email: dane_austin@fastmail.com.au
+License: BSD
+Description: Imperial College Quantum Optics and Laser Science laboratory software.
+Platform: UNKNOWN
+Requires: pyqtgraph_extensions
